@@ -1,2 +1,8 @@
+# def load_model(path):
+#     raise NotImplementedError("Implement model loading logic")
+
+import joblib
+
 def load_model(path):
-    raise NotImplementedError("Implement model loading logic")
+    return joblib.load(path)
+

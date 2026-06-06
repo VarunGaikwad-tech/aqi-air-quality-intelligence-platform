@@ -1,0 +1,2 @@
+.\ML-DL\.venv\Scripts\activate.bat
+deactivate
